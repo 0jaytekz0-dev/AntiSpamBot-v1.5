@@ -31,7 +31,6 @@ FLAGGED_PHRASES = (
     'super writer',
     'cute writer',
     'hentai',
-    'join my',
     '#nsfw',
     'nsfw',
     '#nsfwtwt',
